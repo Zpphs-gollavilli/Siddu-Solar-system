@@ -1,0 +1,34 @@
+{
+  "name": "solar-system",
+  "version": "1.0.0",
+  "description": "A 3D solar system simulation using Three.js",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "keywords": [
+    "three.js",
+    "solar system",
+    "3D",
+    "simulation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.152.2",
+    "vite": "^4.0.0"
+  },
+  "homepage": "https://github.com/yourusername/solar-system#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/solar-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/solar-system/issues"
+  },
+  "devDependencies": {
+    "vite-plugin-html": "^3.2.2"
+  }
+}
